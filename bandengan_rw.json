@@ -1,0 +1,149 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "properties": {
+                "rw": "01",
+                "kabupaten": "Jepara",
+                "kecamatan": "Jepara",
+                "desa": "Bandengan"
+            },
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            110.648,
+                            -6.565
+                        ],
+                        [
+                            110.655,
+                            -6.565
+                        ],
+                        [
+                            110.655,
+                            -6.568
+                        ],
+                        [
+                            110.648,
+                            -6.568
+                        ],
+                        [
+                            110.648,
+                            -6.565
+                        ]
+                    ]
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "rw": "02",
+                "kabupaten": "Jepara",
+                "kecamatan": "Jepara",
+                "desa": "Bandengan"
+            },
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            110.655,
+                            -6.565
+                        ],
+                        [
+                            110.662,
+                            -6.565
+                        ],
+                        [
+                            110.662,
+                            -6.568
+                        ],
+                        [
+                            110.655,
+                            -6.568
+                        ],
+                        [
+                            110.655,
+                            -6.565
+                        ]
+                    ]
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "rw": "03",
+                "kabupaten": "Jepara",
+                "kecamatan": "Jepara",
+                "desa": "Bandengan"
+            },
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            110.648,
+                            -6.568
+                        ],
+                        [
+                            110.655,
+                            -6.568
+                        ],
+                        [
+                            110.655,
+                            -6.572
+                        ],
+                        [
+                            110.648,
+                            -6.572
+                        ],
+                        [
+                            110.648,
+                            -6.568
+                        ]
+                    ]
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "rw": "04",
+                "kabupaten": "Jepara",
+                "kecamatan": "Jepara",
+                "desa": "Bandengan"
+            },
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            110.655,
+                            -6.568
+                        ],
+                        [
+                            110.662,
+                            -6.568
+                        ],
+                        [
+                            110.662,
+                            -6.572
+                        ],
+                        [
+                            110.655,
+                            -6.572
+                        ],
+                        [
+                            110.655,
+                            -6.568
+                        ]
+                    ]
+                ]
+            }
+        }
+    ]
+}

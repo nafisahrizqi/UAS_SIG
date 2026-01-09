@@ -1,0 +1,75 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "Sawah",
+                "luas": "2 Ha",
+                "pemilik": "Warga RW 02"
+            },
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            110.655,
+                            -6.570
+                        ],
+                        [
+                            110.660,
+                            -6.570
+                        ],
+                        [
+                            110.660,
+                            -6.572
+                        ],
+                        [
+                            110.655,
+                            -6.572
+                        ],
+                        [
+                            110.655,
+                            -6.570
+                        ]
+                    ]
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "Kebun",
+                "luas": "1.5 Ha",
+                "pemilik": "Warga RW 03"
+            },
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            110.648,
+                            -6.568
+                        ],
+                        [
+                            110.650,
+                            -6.568
+                        ],
+                        [
+                            110.650,
+                            -6.570
+                        ],
+                        [
+                            110.648,
+                            -6.570
+                        ],
+                        [
+                            110.648,
+                            -6.568
+                        ]
+                    ]
+                ]
+            }
+        }
+    ]
+}

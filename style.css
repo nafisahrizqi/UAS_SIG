@@ -1,0 +1,246 @@
+:root {
+    --primary-color: #2c3e50;
+    --accent-color: #3498db;
+    --text-color: #333;
+    --bg-light: #f8f9fa;
+    --sidebar-width: 300px;
+    --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-color);
+    overflow: hidden;
+    /* Prevent scrolling on body */
+}
+
+.app-container {
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+}
+
+/* Sidebar Styling */
+.sidebar {
+    width: var(--sidebar-width);
+    background: white;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.sidebar-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.sidebar-header .logo {
+    font-size: 2.5rem;
+    color: var(--accent-color);
+    margin-bottom: 0.5rem;
+}
+
+.sidebar-header h1 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.sidebar-header p {
+    font-size: 0.85rem;
+    color: #7f8c8d;
+}
+
+/* Search Box */
+.search-box {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 10px 15px 10px 40px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-family: inherit;
+    outline: none;
+    transition: all 0.3s;
+}
+
+.search-box input:focus {
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+}
+
+.search-box i {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #aaa;
+}
+
+/* Layers & Legend */
+.layers-control,
+.legend-box {
+    margin-bottom: 2rem;
+}
+
+h3 {
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    color: var(--primary-color);
+    border-bottom: 2px solid #eee;
+    padding-bottom: 0.5rem;
+}
+
+.layer-item,
+.legend-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.8rem;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+.layer-item input {
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.legend-item i {
+    width: 25px;
+    text-align: center;
+    margin-right: 10px;
+    font-size: 1.1rem;
+}
+
+.symbol {
+    width: 20px;
+    height: 10px;
+    margin-right: 15px;
+    display: inline-block;
+}
+
+.symbol-admin {
+    background: transparent;
+    border: 3px solid #2c3e50;
+    height: 12px;
+}
+
+.symbol-rw {
+    background: rgba(231, 76, 60, 0.05);
+    border: 1px dashed #e74c3c;
+}
+
+.symbol-rt {
+    background: transparent;
+    border: 1px dotted #f1c40f;
+}
+
+.symbol-road {
+    height: 3px;
+    background: #f39c12;
+}
+
+.symbol-river {
+    height: 3px;
+    background: #3498db;
+}
+
+.symbol-agri {
+    background: rgba(46, 204, 113, 0.4);
+    border: 2px solid #27ae60;
+}
+
+/* Helper Text Colors */
+.text-blue {
+    color: #3498db;
+}
+
+.text-green {
+    color: #2ecc71;
+}
+
+.text-orange {
+    color: #e67e22;
+}
+
+.text-purple {
+    color: #9b59b6;
+}
+
+/* Footer */
+.footer-info {
+    margin-top: auto;
+    text-align: center;
+    font-size: 0.8rem;
+    color: #aaa;
+}
+
+/* Map Container */
+.map-container {
+    flex: 1;
+    position: relative;
+    background: #e0e0e0;
+}
+
+#map {
+    height: 100%;
+    width: 100%;
+}
+
+/* Feature Info Box (Floating) */
+.feature-info {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 300px;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    z-index: 9999;
+    /* Above map controls */
+    transform: translateX(0);
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.feature-info.hidden {
+    transform: translateX(120%);
+    opacity: 0;
+    pointer-events: none;
+}
+
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: none;
+    border: none;
+    font-size: 1.2rem;
+    cursor: pointer;
+    color: #999;
+}
+
+.close-btn:hover {
+    color: #e74c3c;
+}
+
+/* Popup Customization */
+.leaflet-popup-content-wrapper {
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.leaflet-popup-content {
+    margin: 15px;
+}

@@ -1,0 +1,77 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "properties": {
+                "rt": "01",
+                "rw": "01",
+                "kk": "50 KK",
+                "ketua_rt": "Bapak A"
+            },
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            110.648,
+                            -6.565
+                        ],
+                        [
+                            110.652,
+                            -6.565
+                        ],
+                        [
+                            110.652,
+                            -6.568
+                        ],
+                        [
+                            110.648,
+                            -6.568
+                        ],
+                        [
+                            110.648,
+                            -6.565
+                        ]
+                    ]
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "rt": "02",
+                "rw": "01",
+                "kk": "45 KK",
+                "ketua_rt": "Bapak B"
+            },
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            110.652,
+                            -6.565
+                        ],
+                        [
+                            110.655,
+                            -6.565
+                        ],
+                        [
+                            110.655,
+                            -6.568
+                        ],
+                        [
+                            110.652,
+                            -6.568
+                        ],
+                        [
+                            110.652,
+                            -6.565
+                        ]
+                    ]
+                ]
+            }
+        }
+    ]
+}

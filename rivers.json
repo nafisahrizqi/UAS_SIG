@@ -1,0 +1,33 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Sungai Gelis",
+                "width": "10 m"
+            },
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        110.658,
+                        -6.575
+                    ],
+                    [
+                        110.660,
+                        -6.570
+                    ],
+                    [
+                        110.662,
+                        -6.565
+                    ],
+                    [
+                        110.665,
+                        -6.560
+                    ]
+                ]
+            }
+        }
+    ]
+}

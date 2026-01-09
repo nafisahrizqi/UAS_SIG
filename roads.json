@@ -1,0 +1,76 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Jl. Raya Bandengan",
+                "type": "Jalan Utama",
+                "length": "2.5 km"
+            },
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        110.645,
+                        -6.570
+                    ],
+                    [
+                        110.655,
+                        -6.568
+                    ],
+                    [
+                        110.665,
+                        -6.565
+                    ]
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Jl. Pantai Indah",
+                "type": "Jalan Lokal",
+                "length": "1.2 km"
+            },
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        110.655,
+                        -6.568
+                    ],
+                    [
+                        110.655,
+                        -6.560
+                    ],
+                    [
+                        110.650,
+                        -6.555
+                    ]
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Jl. Tirta Samudra",
+                "type": "Jalan Lokal",
+                "length": "0.8 km"
+            },
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        110.648,
+                        -6.565
+                    ],
+                    [
+                        110.652,
+                        -6.572
+                    ]
+                ]
+            }
+        }
+    ]
+}

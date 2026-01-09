@@ -1,0 +1,24 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Desa Bandengan",
+        "kode": "3320042010"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [110.648, -6.560],
+            [110.665, -6.560],
+            [110.665, -6.580],
+            [110.648, -6.580],
+            [110.648, -6.560]
+          ]
+        ]
+      }
+    }
+  ]
+}

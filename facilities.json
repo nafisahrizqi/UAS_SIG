@@ -1,0 +1,95 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Kantor Desa Bandengan",
+                "type": "office",
+                "description": "Pusat pemerintahan desa."
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    110.655,
+                    -6.568
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Masjid Jami Al-Istiqomah",
+                "type": "mosque",
+                "description": "Masjid utama desa."
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    110.657,
+                    -6.570
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "SD Negeri 1 Bandengan",
+                "type": "school",
+                "description": "Sekolah Dasar Negeri."
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    110.652,
+                    -6.565
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Pantai Bandengan",
+                "type": "tourism",
+                "description": "Destinasi wisata populer."
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    110.645,
+                    -6.562
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Sunset Beach Hotel",
+                "type": "hotel",
+                "description": "Hotel pinggir pantai dengan pemandangan indah."
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    110.646,
+                    -6.564
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Bandengan Seafood Resto",
+                "type": "restaurant",
+                "description": "Restoran seafood segar khas Jepara."
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    110.648,
+                    -6.563
+                ]
+            }
+        }
+    ]
+}
